@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.vadapter.online" }], "destination": "https://vadapter.online/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vadapter.online"
+        }
+      ],
+      "destination": "https://vadapter.online/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/refund/:path*",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
