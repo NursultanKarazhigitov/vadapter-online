@@ -28,7 +28,7 @@
 <main>
 <article class="legal"><div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: October 21, 2026</p>
+<p class="updated">Last updated: December 1, 2026</p>
 
 <p>Vadapter AI (“we”, “us”) provides an AI agent that turns chat messages, voice notes, photos and PDF files into rows in a Google Sheet chosen by the user. This policy explains what data we process, why, and the choices you have. Questions: <a href="mailto:support@vadapter.online">support@vadapter.online</a>.</p>
 
@@ -54,6 +54,7 @@
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td>Account email and name (sign-in is handled by Clerk)</td><td>To create and secure your account.</td></tr>
 <tr><td>Google account email and OAuth access/refresh tokens</td><td>To read the structure of the spreadsheet you selected and write the rows you confirm. Tokens are stored encrypted.</td></tr>
+<tr><td>Google Calendar events (only if the agent’s author turned the calendar on and you allowed access)</td><td>To answer questions about your schedule and to create, move or delete the events you confirm. Event details are read when you ask and are not stored.</td></tr>
 <tr><td>Agent settings (spreadsheet ID, tab names, column names, dropdown values, instructions)</td><td>So the agent knows where and how to write.</td></tr>
 <tr><td>Messages sent to the agent, and text recognized from voice notes, photos and PDFs</td><td>To prepare the record shown on the confirmation card and to keep a short chat context.</td></tr>
 <tr><td>Telegram chat ID</td><td>To deliver replies to the right chat.</td></tr>
@@ -70,17 +71,24 @@
 <li>write the rows that you (or your end user) confirmed on the review card.</li>
 </ul>
 <p>We do not read, list or modify any other files in your Google Drive.</p>
+<h3>Google Calendar</h3>
+<p>Some agents can also work with your calendar. Only if the agent’s author turned this feature on, we ask Google for access to the events of your calendars (<code>calendar.events</code>). You can decline it and still use the spreadsheet. We use this access only on your request, and only with your primary calendar, to:</p>
+<ul>
+<li>read your events for the days you ask about (for example, “What do I have tomorrow?”);</li>
+<li>create an event you describe, move an event you name to a new time, or delete an event you name — each only after you confirm it on the review card.</li>
+</ul>
+<p>We never change your calendar without your confirmation, do not read other calendars, and do not store your events: event details are used to answer you in the conversation and are then discarded. Users who never turn this feature on are never asked for calendar access. You can withdraw calendar access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <blockquote>Vadapter AI’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</blockquote>
 <p>Specifically, Google user data is not used to develop, improve or train generalized AI or machine-learning models; it is not sold; it is not used for advertising; and it is not read by people except with your consent, for security purposes, to comply with the law, or when aggregated and anonymized for internal operations.</p>
 
 <h2>Service providers</h2>
 <p>We share data only with providers that help us run the service, under contracts that require them to protect it:</p>
 <ul>
-<li><strong>OpenAI</strong> — understanding messages, transcribing voice notes and reading photos and PDFs. Data sent through the OpenAI API is not used to train their models.</li>
+<li><strong>OpenAI</strong> — understanding messages, transcribing voice notes, reading photos and PDFs, and wording replies about your calendar events when you ask about them. Data sent through the OpenAI API is not used to train their models.</li>
 <li><strong>Railway</strong> — application hosting and database.</li>
 <li><strong>Clerk</strong> — account sign-in.</li>
 <li><strong>Telegram</strong> — message delivery.</li>
-<li><strong>Google</strong> — Google Sheets, where your records are stored.</li>
+<li><strong>Google</strong> — Google Sheets, where your records are stored, and Google Calendar, if you connect it.</li>
 </ul>
 <p>We do not sell personal data and do not share it for cross-context behavioral advertising.</p>
 
